@@ -22,9 +22,9 @@ const _IndexKind_name = "IndexKindInvalidIndexKindPrimaryKeyIndexKindNormalIndex
 var _IndexKind_index = [...]uint8{0, 16, 35, 50, 65, 82, 98, 117}
 
 func (i IndexKind) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_IndexKind_index)-1 {
+	if i < 0 || i > 6 {
 		return "IndexKind(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _IndexKind_name[_IndexKind_index[idx]:_IndexKind_index[idx+1]]
 }

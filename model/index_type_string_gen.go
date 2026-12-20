@@ -18,9 +18,9 @@ const _IndexType_name = "IndexTypeNoneIndexTypeBtreeIndexTypeHash"
 var _IndexType_index = [...]uint8{0, 13, 27, 40}
 
 func (i IndexType) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_IndexType_index)-1 {
+	if i < 0 || i > 2 {
 		return "IndexType(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _IndexType_name[_IndexType_index[idx]:_IndexType_index[idx+1]]
 }
