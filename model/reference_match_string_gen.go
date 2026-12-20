@@ -19,9 +19,9 @@ const _ReferenceMatch_name = "ReferenceMatchNoneReferenceMatchFullReferenceMatch
 var _ReferenceMatch_index = [...]uint8{0, 18, 36, 57, 77}
 
 func (i ReferenceMatch) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_ReferenceMatch_index)-1 {
+	if i < 0 || i > 3 {
 		return "ReferenceMatch(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _ReferenceMatch_name[_ReferenceMatch_index[idx]:_ReferenceMatch_index[idx+1]]
 }
